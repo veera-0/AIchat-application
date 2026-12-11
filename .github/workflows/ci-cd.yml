@@ -22,7 +22,7 @@ jobs:
       # save test reports if needed from later inspection
       - name: Upload test reports
         if: always()
-        uses: actions/upload-artifcat@v4
+        uses: actions/upload-artifact@v4
         with:
           name: test-reports
           path: targe/surefire-reports/
