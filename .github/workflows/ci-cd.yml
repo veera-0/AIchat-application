@@ -25,5 +25,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: test-reports
-          path: targe/surefire-reports/
+          path: target/surefire-reports/
 
